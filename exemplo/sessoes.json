@@ -1,0 +1,8 @@
+{
+  "walk_min": 20,
+  "trot_min": 18,
+  "canter_min": 6,
+  "sessions_week": 4,
+  "care_done": 7,
+  "rest_days": 2
+}
